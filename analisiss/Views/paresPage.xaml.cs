@@ -2,6 +2,7 @@ namespace analisiss.Views;
 
 public partial class paresPage : ContentPage
 {
+    //meylin casares
 	public paresPage()
 	{
 		InitializeComponent();

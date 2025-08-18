@@ -2,6 +2,7 @@ namespace analisiss.Views;
 
 public partial class cuentaRegresivaPage : ContentPage
 {
+    //meylin casares
     int contador = 10;
 	public cuentaRegresivaPage()
 	{
