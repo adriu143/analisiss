@@ -2,6 +2,7 @@ namespace analisiss.Views;
 
 public partial class langostaPage : ContentPage
 {
+    //josue isaac melgar
 	public langostaPage()
 	{
 		InitializeComponent();
