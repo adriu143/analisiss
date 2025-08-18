@@ -2,6 +2,7 @@ namespace analisiss.Views;
 
 public partial class sueldoPage : ContentPage
 {
+    //Jessica Janeth 
 	public sueldoPage()
 	{
 		InitializeComponent();
