@@ -5,6 +5,7 @@ namespace analisiss.Views;
 
 public partial class tablasPage : ContentPage
 {
+    //ana betsabe portillo
     public ObservableCollection<Tabla> Tablas { get; set; }
 	public tablasPage()
 	{
